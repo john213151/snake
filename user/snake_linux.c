@@ -340,7 +340,7 @@ void food(void) {
         if (food_crush_on == 1) continue; // 겹쳤을 경우 while문을 다시 시작
 
         gotoxy(MAP_X + food_x, MAP_Y + food_y, "♪"); // 안겹쳤을 경우 좌표값에 food를 찍고
-        if (speed > 20) speed -= 3; // 속도 증가
+        //if (speed > 20) speed -= 3; // 속도 증가
         break;
     }
 }
